@@ -1,0 +1,6 @@
+{
+  "name": "الاسواني",
+  "description": "تطبيق الاسواني لجمع وتحليل العروض والتخفيضات ومقارنة الأسعار من أشهر متاجر الإمارات مع ذكاء اصطناعي يحلل أفضل وقت للشراء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
